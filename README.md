@@ -47,15 +47,15 @@ Example run
 
 ```
 ============================================================
-🔗 PDF Scraper using Crawl4AI
+ PDF Scraper using Crawl4AI
 ============================================================
 
-📎 Enter URL to scrape (or press Enter for demo): https://example.com/documents
+ Enter URL to scrape (or press Enter for demo): https://example.com/documents
 
-🔍 Scraping PDFs from: https://example.com/documents
+ Scraping PDFs from: https://example.com/documents
 --------------------------------------------------
 
-📄 Found 3 PDF file(s):
+ Found 3 PDF file(s):
 --------------------------------------------------
   1. report-2024.pdf
      URL: https://example.com/documents/report-2024.pdf
@@ -66,18 +66,18 @@ Example run
   3. manual.pdf
      URL: https://example.com/files/manual.pdf
 
-📥 Download all PDFs? (y/n): y
+ Download all PDFs? (y/n): y
 
-📥 Downloading 3 PDFs to 'downloaded_pdfs/'
+ Downloading 3 PDFs to 'downloaded_pdfs/'
 --------------------------------------------------
-  ✅ [1/3] report-2024.pdf
-  ✅ [2/3] guidelines.pdf
-  ✅ [3/3] manual.pdf
+  [1/3] report-2024.pdf
+  [2/3] guidelines.pdf
+  [3/3] manual.pdf
 
-✅ Download complete! Files saved to 'downloaded_pdfs/'
+ Download complete! Files saved to 'downloaded_pdfs/'
 
 ============================================================
-👋 Done!
+ Done!
 ============================================================
 ```
 
